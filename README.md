@@ -112,3 +112,15 @@ You'll need:
 * **Native Bridge Features:** Push notifications from iOS
 * **Video Editing:** Filters, text overlays, basic editing
 * **Server-Side Processing:** For better performance on effects
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
